@@ -45,7 +45,7 @@ from aiogram.exceptions import (
 # =========================================================
 # КОНФИГУРАЦИЯ (Variables қажет емес)
 # =========================================================
-BOT_TOKEN = "9037365082:AAEh4z9EEXCL9mexLY9FuoJuP9xTpD6iREE"
+BOT_TOKEN = "9012314155:AAEoGUo4q-0KmSZQKJIasyzX_YeK5YXr9fI"
 ADMIN_IDS = [8942851703]
 BUY_USERNAME = "JOKWRHUB18"
 
